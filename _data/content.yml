@@ -64,7 +64,7 @@ projects:
   github: https://github.com/RetroXR/RetroXR
   icon: res/retroxr.svg
   featured: true
-  role: founder
+  role: contributor
 - name: Synthetic Heart
   type:
     en: AI / Agents
@@ -202,14 +202,6 @@ press:
     it: Articolo
     jp: 記事
   url: https://gardinerbryant.com/the-cemu-security-psa-and-why-retrodecks/
-- title:
-    en: The Definitive Guide to PSP Emulation on Any SteamOS Device
-  publication: Gardiner Bryant / TheBryantReview
-  topic:
-    en: Coverage
-    it: Articolo
-    jp: 記事
-  url: https://gardinerbryant.com/the-definitive-guide-to-psp-emulation-on-any-steamos-device/
 theme:
   highlight: '#A78BFA'
 skills:
