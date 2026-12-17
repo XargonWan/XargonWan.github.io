@@ -355,8 +355,8 @@ skills:
   - Release Engineering
   - Community Management
 contact:
-  enabled: false
-  form_id: ''
+  enabled: true
+  form_id: 'mljnlqaj'
   topics:
   - en: Job opportunity
     it: Opportunità lavorativa
