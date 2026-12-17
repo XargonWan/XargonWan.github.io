@@ -1,6 +1,6 @@
 title: XargonWan | Open Source & Digital Experiences
-description: Open source software, emulation, immersive computing, and experimental projects.
-url: ""
+description: DevOps, cloud infrastructure, Linux, open-source engineering, immersive experiences and AI agents.
+url: "https://xargonwan.github.io"
 baseurl: ""
 markdown: kramdown
 exclude: [README.md, LICENSE]
