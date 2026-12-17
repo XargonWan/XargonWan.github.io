@@ -1,0 +1,1 @@
+{%- assign v = include.value -%}{%- if v.en -%}<span data-i18n data-en="{{ v.en | escape }}" data-it="{{ v.it | default: v.en | escape }}" data-jp="{{ v.jp | default: v.en | escape }}">{{ v.en | escape }}</span>{%- else -%}{{ v | escape }}{%- endif -%}

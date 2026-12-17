@@ -1,0 +1,490 @@
+site:
+  name: XargonWan
+  avatar: https://avatars.githubusercontent.com/u/6771419?v=4
+  headline:
+    en: Building the worlds between hardware and imagination.
+    it: Costruire mondi tra hardware e immaginazione.
+    jp: ハードウェアと想像力の間に世界を創る。
+  intro:
+    en: DevOps, cloud infrastructure, Linux and open-source engineering — from resilient
+      systems to immersive experiences and AI agents.
+    it: 'DevOps, infrastruttura cloud, Linux e ingegneria open source: dai sistemi
+      resilienti alle esperienze immersive e agli agenti AI.'
+    jp: DevOps、クラウドインフラ、Linux、オープンソース開発。堅牢なシステムから没入型体験、AIエージェントまで。
+  tagline:
+    en: Developer • Open-source builder • Digital preservation
+    it: Sviluppatore • Open source • Preservazione digitale
+    jp: 開発者 • オープンソース • デジタル保存
+  github: https://github.com/XargonWan
+  show_email: false
+projects:
+- name: RetroDECK
+  type:
+    en: Emulation platform
+    it: Piattaforma di emulazione
+    jp: エミュレーション基盤
+  label:
+    en: Featured
+    it: In evidenza
+    jp: 注目
+  description:
+    en: A streamlined, open-source retro gaming experience for Steam Deck and Linux.
+      A long-running project and community effort.
+    it: Esperienza di retrogaming open source per Steam Deck e Linux, sviluppata con
+      la comunità.
+    jp: Steam DeckとLinux向けのオープンソースレトロゲーム環境。コミュニティとともに開発。
+  tags:
+  - Linux
+  - Emulation
+  - Flatpak
+  url: https://retrodeck.net/
+  github: https://github.com/RetroDECK
+  icon: res/retrodeck.svg
+  featured: true
+  role: founder
+- name: RetroXR
+  type:
+    en: XR / Emulation
+    it: XR / Emulazione
+    jp: XR / エミュレーション
+  label:
+    en: Featured
+    it: In evidenza
+    jp: 注目
+  description:
+    en: Bringing the physical rituals of retro gaming into immersive VR and desktop
+      environments.
+    it: Porta i rituali del retrogaming in ambienti VR e desktop immersivi.
+    jp: レトロゲームの体験をVRとデスクトップの没入型環境へ。
+  tags:
+  - Virtual Reality
+  - Libretro
+  - Open Source
+  url: https://github.com/XargonWan/RetroXR
+  github: https://github.com/XargonWan/RetroXR
+  icon: res/retroxr.svg
+  featured: true
+  role: founder
+- name: Synthetic Heart
+  type:
+    en: AI / Agents
+    it: AI / Agenti
+    jp: AI / エージェント
+  label:
+    en: Experimental
+    it: Sperimentale
+    jp: 実験的
+  description:
+    en: Explorations in synthetic characters, persistent intelligence and multi-interface
+      systems.
+    it: Esplora personaggi sintetici, intelligenza persistente e sistemi multi-interfaccia.
+    jp: 合成人格、永続的な知能、複数インターフェースを探求。
+  tags:
+  - Artificial Intelligence
+  - Automation
+  - Agents
+  url: https://github.com/XargonWan/Synthetic_Heart
+  github: https://github.com/XargonWan/Synthetic_Heart
+  icon: res/synthetic-heart.svg
+  featured: true
+  role: founder
+- name: HyPrism
+  type:
+    en: Software engineering
+    it: Ingegneria software
+    jp: ソフトウェア工学
+  label:
+    en: Open source
+    it: Open source
+    jp: オープンソース
+  description:
+    en: An independent software project. Explore the repository for implementation
+      details and current status.
+    it: Progetto software indipendente. Consulta il repository per dettagli e stato.
+    jp: 独立したソフトウェアプロジェクト。詳細と進捗はリポジトリを参照。
+  tags:
+  - Development
+  - Open Source
+  url: https://github.com/XargonWan/HyPrism
+  github: https://github.com/XargonWan/HyPrism
+  icon: res/hyprism.svg
+  featured: false
+  role: contributor
+- name: VIDEODROME
+  type:
+    en: Infrastructure
+    it: Infrastruttura
+    jp: インフラ
+  label:
+    en: Open source
+    it: Open source
+    jp: オープンソース
+  description:
+    en: Infrastructure-oriented engineering and self-hosted experimentation.
+    it: Ingegneria infrastrutturale e sperimentazione self-hosted.
+    jp: インフラ開発とセルフホスティングの実験。
+  tags:
+  - Linux
+  - DevOps
+  - Self-hosting
+  url: https://github.com/XargonWan/VIDEODROME
+  github: https://github.com/XargonWan/VIDEODROME
+  icon: res/videodrome.svg
+  featured: false
+  role: founder
+press:
+- title:
+    en: 'Inside RetroXR with Xenu: The Developer Bringing Retro Gaming’s Rituals into
+      VR'
+  publication: Gardiner Bryant / TheBryantReview
+  topic:
+    en: Interview
+    it: Intervista
+    jp: インタビュー
+  url: https://gardinerbryant.com/inside-retroxr-with-xenu-the-developer-bringing-retro-gamings-rituals-into-vr/
+- title:
+    en: 'RetroDECK Is More Than Emulation: An Interview with the Devs'
+  publication: Gardiner Bryant / TheBryantReview
+  topic:
+    en: Interview
+    it: Intervista
+    jp: インタビュー
+  url: https://gardinerbryant.com/retrodeck-is-more-than-emulation-an-interview-with-the-devs/
+- title:
+    en: The Cemu Security PSA and Why RetroDECK’s Approach Matters
+  publication: Gardiner Bryant / TheBryantReview
+  topic:
+    en: Coverage
+    it: Articolo
+    jp: 記事
+  url: https://gardinerbryant.com/the-cemu-security-psa-and-why-retrodecks/
+- title:
+    en: The Definitive Guide to PSP Emulation on Any SteamOS Device
+  publication: Gardiner Bryant / TheBryantReview
+  topic:
+    en: Coverage
+    it: Articolo
+    jp: 記事
+  url: https://gardinerbryant.com/the-definitive-guide-to-psp-emulation-on-any-steamos-device/
+theme:
+  highlight: '#A78BFA'
+skills:
+- name:
+    en: Cloud & Infrastructure
+    it: Cloud e infrastruttura
+    jp: クラウドとインフラ
+  code: CLD
+  technologies:
+  - AWS
+  - Google Cloud
+  - Microsoft Azure
+  - Terraform
+  - Ansible (basic)
+- name:
+    en: DevOps & CI/CD
+    it: DevOps e CI/CD
+    jp: DevOpsとCI/CD
+  code: CICD
+  technologies:
+  - GitHub Actions
+  - GitLab CI/CD
+  - Jenkins
+  - Argo CD
+  - Amazon CodeCommit
+- name:
+    en: Containers & Orchestration
+    it: Container e orchestrazione
+    jp: コンテナとオーケストレーション
+  code: CTR
+  technologies:
+  - Docker
+  - Podman
+  - Docker Compose
+  - Kubernetes
+  - Helm
+- name:
+    en: Linux & System Administration
+    it: Linux e amministrazione sistemi
+    jp: Linuxとシステム管理
+  code: SYS
+  technologies:
+  - Linux
+  - Bash
+  - Embedded Linux
+  - Flatpak
+  - Virtualization
+- name:
+    en: SRE & Observability
+    it: SRE e osservabilità
+    jp: SREとオブザーバビリティ
+  code: SRE
+  technologies:
+  - Datadog
+  - Grafana
+  - Loki
+  - Incident Response
+  - Disaster Recovery
+  - JMeter
+- name:
+    en: AI & Agentic Systems
+    it: AI e sistemi agentici
+    jp: AIとエージェントシステム
+  code: AI
+  technologies:
+  - LLMs
+  - AI Agents
+  - MCP
+  - Persistent Memory
+  - Self-hosted AI
+- name:
+    en: Databases & Networking
+    it: Database e reti
+    jp: データベースとネットワーク
+  code: NET
+  technologies:
+  - MySQL
+  - MariaDB
+  - PostgreSQL
+  - Nginx
+  - Apache
+  - TLS
+- name:
+    en: Software Engineering
+    it: Ingegneria software
+    jp: ソフトウェア工学
+  code: DEV
+  technologies:
+  - Python
+  - Git
+  - REST API
+  - WebSocket
+  - YAML
+  - JSON
+  - Vue.js
+  - Selenium
+- name:
+    en: Open Source & Leadership
+    it: Open source e leadership
+    jp: オープンソースとリーダーシップ
+  code: FOSS
+  technologies:
+  - FOSS
+  - Project Management
+  - Release Engineering
+  - Community Management
+contact:
+  enabled: false
+  form_id: ''
+  topics:
+  - en: Job opportunity
+    it: Opportunità lavorativa
+    jp: 仕事のご相談
+  - en: Project collaboration
+    it: Collaborazione
+    jp: プロジェクト協力
+  - en: Press & interview
+    it: Stampa e interviste
+    jp: 取材・インタビュー
+  - en: Other
+    it: Altro
+    jp: その他
+links:
+- name: GitHub
+  url: https://github.com/XargonWan
+roles:
+  founder:
+    en: Founder
+    it: Fondatore
+    jp: 創設者
+  contributor:
+    en: Contributor
+    it: Collaboratore
+    jp: コントリビューター
+ui:
+  t0:
+    en: Skills
+    it: Competenze
+    jp: スキル
+  t1:
+    en: Projects
+    it: Progetti
+    jp: プロジェクト
+  t2:
+    en: Press
+    it: Stampa
+    jp: メディア
+  t3:
+    en: About
+    it: Chi sono
+    jp: 紹介
+  t4:
+    en: Contact
+    it: Contatti
+    jp: お問い合わせ
+  t5:
+    en: INDEPENDENT OPEN-SOURCE WORKSHOP
+    it: LABORATORIO OPEN SOURCE INDIPENDENTE
+    jp: 独立系オープンソース工房
+  t6:
+    en: EST. IN CODE
+    it: NATO NEL CODICE
+    jp: コードから誕生
+  t7:
+    en: Explore projects
+    it: Esplora i progetti
+    jp: プロジェクトを見る
+  t8:
+    en: Browse GitHub ↗
+    it: Visita GitHub ↗
+    jp: GitHubを見る ↗
+  t9:
+    en: '[ SYSTEM ONLINE ]'
+    it: '[ SISTEMA ONLINE ]'
+    jp: '[ システム稼働中 ]'
+  t10:
+    en: EXPLORE / BUILD / PRESERVE
+    it: ESPLORA / CREA / PRESERVA
+    jp: 探求 / 開発 / 保存
+  t11:
+    en: 01 / PORTFOLIO
+    it: 01 / PORTFOLIO
+    jp: 01 / ポートフォリオ
+  t12:
+    en: SCROLL TO EXPLORE ↓
+    it: SCORRI PER ESPLORARE ↓
+    jp: スクロールして見る ↓
+  t13:
+    en: 01 — TECHNICAL EXPERTISE
+    it: 01 — COMPETENZE TECNICHE
+    jp: 01 — 技術スキル
+  t14:
+    en: Skills & expertise.
+    it: Competenze tecniche.
+    jp: 技術と専門知識。
+  t15:
+    en: Infrastructure, automation, software engineering and open-source development.
+    it: Infrastruttura, automazione, ingegneria software e sviluppo open source.
+    jp: インフラ、自動化、ソフトウェア工学、オープンソース開発。
+  t16:
+    en: 02 — SELECTED WORK
+    it: 02 — PROGETTI SELEZIONATI
+    jp: 02 — 主な活動
+  t17:
+    en: Things I build.
+    it: I miei progetti.
+    jp: 開発プロジェクト。
+  t18:
+    en: From software preservation to immersive worlds and intelligent agents. A selection
+      of ongoing and past work.
+    it: Dalla preservazione del software ai mondi immersivi e agli agenti intelligenti.
+      Una selezione di progetti presenti e passati.
+    jp: ソフトウェア保存から没入型世界、AIエージェントまで。現在と過去の活動を紹介します。
+  t19:
+    en: Explore project
+    it: Esplora il progetto
+    jp: プロジェクトを見る
+  t20:
+    en: Source ↗
+    it: Codice ↗
+    jp: ソース ↗
+  t21:
+    en: MORE IN THE REPOSITORIES
+    it: ALTRI PROGETTI NEI REPOSITORY
+    jp: その他のリポジトリ
+  t22:
+    en: View all GitHub projects ↗
+    it: Tutti i progetti su GitHub ↗
+    jp: GitHubの全プロジェクト ↗
+  t23:
+    en: 03 — IN THE CONVERSATION
+    it: 03 — MEDIA
+    jp: 03 — メディア掲載
+  t24:
+    en: Words & wavelengths.
+    it: Interviste e articoli.
+    jp: インタビューと記事。
+  t25:
+    en: Interviews, features, and discussions about open-source development, emulation,
+      and what's next.
+    it: Interviste e approfondimenti su open source, emulazione e futuro.
+    jp: オープンソース開発、エミュレーション、今後の展望に関する記事。
+  t26:
+    en: 04 — BEHIND THE TERMINAL
+    it: 04 — DIETRO IL TERMINALE
+    jp: 04 — 開発者について
+  t27:
+    en: Curiosity is the operating system.
+    it: La curiosità è il sistema operativo.
+    jp: 好奇心が原動力。
+  t28:
+    en: I work at the intersection of open-source software, Linux, game preservation,
+      and emerging digital interfaces.
+    it: Lavoro tra software open source, Linux, preservazione dei videogiochi e nuove
+      interfacce digitali.
+    jp: オープンソース、Linux、ゲーム保存、新しいデジタルインターフェースに取り組んでいます。
+  t29:
+    en: 'My projects are driven by a simple idea: technology should be open to explore,
+      understand, modify, and share.'
+    it: 'I miei progetti nascono da un principio: la tecnologia deve essere libera
+      da esplorare, comprendere, modificare e condividere.'
+    jp: 技術は自由に探求し、理解し、改良し、共有できるべきだと考えています。
+  t30:
+    en: Follow the work on GitHub ↗
+    it: Segui i progetti su GitHub ↗
+    jp: GitHubで活動を見る ↗
+  t31:
+    en: 05 — GET IN TOUCH
+    it: 05 — CONTATTI
+    jp: 05 — お問い合わせ
+  t32:
+    en: Let's build something together.
+    it: Costruiamo qualcosa insieme.
+    jp: 一緒に何かを作りましょう。
+  t33:
+    en: Open to professional opportunities, open-source collaborations, interviews
+      and interesting projects.
+    it: Disponibile per opportunità professionali, collaborazioni open source, interviste
+      e progetti interessanti.
+    jp: 仕事の機会、オープンソースでの協力、取材やプロジェクトのご相談を歓迎します。
+  t34:
+    en: Name
+    it: Nome
+    jp: お名前
+  t35:
+    en: Email
+    it: Email
+    jp: メールアドレス
+  t36:
+    en: Subject
+    it: Oggetto
+    jp: 件名
+  t37:
+    en: Select a topic
+    it: Seleziona un argomento
+    jp: 項目を選択
+  t38:
+    en: Message
+    it: Messaggio
+    jp: メッセージ
+  t39:
+    en: Leave this empty
+    it: Lascia vuoto
+    jp: 空欄のままにしてください
+  t40:
+    en: Send message
+    it: Invia messaggio
+    jp: 送信
+  t41:
+    en: BUILT WITH CURIOSITY · POWERED BY OPEN SOURCE
+    it: CREATO CON CURIOSITÀ · OPEN SOURCE
+    jp: 好奇心から生まれたオープンソース
+  t42:
+    en: BACK TO TOP ↑
+    it: TORNA IN ALTO ↑
+    jp: ページ上部へ ↑
+  privacy:
+    en: Formspree processes your contact details and message to deliver your inquiry.
+      Please do not include sensitive information.
+    it: Formspree tratta i tuoi recapiti e il messaggio per inoltrare la richiesta.
+      Non includere dati sensibili.
+    jp: Formspreeはお問い合わせを届けるために連絡先とメッセージを処理します。機密情報は入力しないでください。
