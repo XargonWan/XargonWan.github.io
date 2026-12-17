@@ -6,7 +6,7 @@ site:
     it: Costruire mondi tra hardware e immaginazione.
     jp: ハードウェアと想像力の間に世界を創る。
   intro:
-    en: DevOps, cloud infrastructure, Linux and open-source engineering — from resilient
+    en: DevOps, cloud infrastructure, Linux and open-source engineering:from resilient
       systems to immersive experiences and AI agents.
     it: 'DevOps, infrastruttura cloud, Linux e ingegneria open source: dai sistemi
       resilienti alle esperienze immersive e agli agenti AI.'
@@ -71,9 +71,9 @@ projects:
     it: AI / Agenti
     jp: AI / エージェント
   label:
-    en: Experimental
-    it: Sperimentale
-    jp: 実験的
+    en: Featured
+    it: In evidenza
+    jp: 注目
   description:
     en: Explorations in synthetic characters, persistent intelligence and multi-interface
       systems.
@@ -354,9 +354,9 @@ ui:
     it: SCORRI PER ESPLORARE ↓
     jp: スクロールして見る ↓
   t13:
-    en: 01 — TECHNICAL EXPERTISE
-    it: 01 — COMPETENZE TECNICHE
-    jp: 01 — 技術スキル
+    en: 01:TECHNICAL EXPERTISE
+    it: 01:COMPETENZE TECNICHE
+    jp: 01:技術スキル
   t14:
     en: Skills & expertise.
     it: Competenze tecniche.
@@ -366,9 +366,9 @@ ui:
     it: Infrastruttura, automazione, ingegneria software e sviluppo open source.
     jp: インフラ、自動化、ソフトウェア工学、オープンソース開発。
   t16:
-    en: 02 — SELECTED WORK
-    it: 02 — PROGETTI SELEZIONATI
-    jp: 02 — 主な活動
+    en: 02:SELECTED WORK
+    it: 02:PROGETTI SELEZIONATI
+    jp: 02:主な活動
   t17:
     en: Things I build.
     it: I miei progetti.
@@ -396,9 +396,9 @@ ui:
     it: Tutti i progetti su GitHub ↗
     jp: GitHubの全プロジェクト ↗
   t23:
-    en: 03 — IN THE CONVERSATION
-    it: 03 — MEDIA
-    jp: 03 — メディア掲載
+    en: 03:IN THE CONVERSATION
+    it: 03:MEDIA
+    jp: 03:メディア掲載
   t24:
     en: Words & wavelengths.
     it: Interviste e articoli.
@@ -409,9 +409,9 @@ ui:
     it: Interviste e approfondimenti su open source, emulazione e futuro.
     jp: オープンソース開発、エミュレーション、今後の展望に関する記事。
   t26:
-    en: 04 — BEHIND THE TERMINAL
-    it: 04 — DIETRO IL TERMINALE
-    jp: 04 — 開発者について
+    en: 04:BEHIND THE TERMINAL
+    it: 04:DIETRO IL TERMINALE
+    jp: 04:開発者について
   t27:
     en: Curiosity is the operating system.
     it: La curiosità è il sistema operativo.
@@ -433,9 +433,9 @@ ui:
     it: Segui i progetti su GitHub ↗
     jp: GitHubで活動を見る ↗
   t31:
-    en: 05 — GET IN TOUCH
-    it: 05 — CONTATTI
-    jp: 05 — お問い合わせ
+    en: 05:GET IN TOUCH
+    it: 05:CONTATTI
+    jp: 05:お問い合わせ
   t32:
     en: Let's build something together.
     it: Costruiamo qualcosa insieme.
