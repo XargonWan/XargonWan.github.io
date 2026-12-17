@@ -202,6 +202,38 @@ press:
     it: Articolo
     jp: 記事
   url: https://gardinerbryant.com/the-cemu-security-psa-and-why-retrodecks/
+- title:
+    en: 'RetroDECK: Talking About Their Biggest Update Yet'
+  publication: Gardiner Bryant / TheBryantReview
+  topic:
+    en: Coverage
+    it: Articolo
+    jp: 記事
+  url: https://gardinerbryant.com/retrodeck-thtalking-about-their-bigget-update-yet/
+- title:
+    en: 'RetroDECK 0.10.0b Is a Ground-Up Rewrite, Not Just an Update'
+  publication: Gardiner Bryant / TheBryantReview
+  topic:
+    en: Coverage
+    it: Articolo
+    jp: 記事
+  url: https://gardinerbryant.com/retrodeck-0-10-0b-is-a-ground-up-rewrite-not-just-an-update/
+- title:
+    en: 'RetroDECK’s Big Plans for the Future'
+  publication: Gardiner Bryant / TheBryantReview
+  topic:
+    en: Coverage
+    it: Articolo
+    jp: 記事
+  url: https://gardinerbryant.com/retrodecks-big-plans-for-the-future/
+- title:
+    en: 'RetroDECK 0.11.0 Is Building Something Bigger Than Emulation'
+  publication: Gardiner Bryant / TheBryantReview
+  topic:
+    en: Coverage
+    it: Articolo
+    jp: 記事
+  url: https://gardinerbryant.com/retrodeck-0-11-0-is-building-something-bigger-than-emulation/
 theme:
   highlight: '#A78BFA'
 skills:
