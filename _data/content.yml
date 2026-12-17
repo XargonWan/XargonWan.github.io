@@ -236,6 +236,20 @@ press:
   url: https://gardinerbryant.com/retrodeck-0-11-0-is-building-something-bigger-than-emulation/
 theme:
   highlight: '#A78BFA'
+effects:
+  enabled: true
+  toggle: true
+  respect_reduced_motion: true
+  particles: true
+  particle_count: 40
+  orbital_avatar: true
+  card_spotlight: true
+  card_tilt: true
+  terminal_typewriter: true
+  circuit_background: true
+  ambient_glow: true
+  scroll_reveal: true
+  language_transition: true
 skills:
 - name:
     en: Cloud & Infrastructure
