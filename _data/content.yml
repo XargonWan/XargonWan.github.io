@@ -60,8 +60,8 @@ projects:
   - Virtual Reality
   - Libretro
   - Open Source
-  url: https://github.com/XargonWan/RetroXR
-  github: https://github.com/XargonWan/RetroXR
+  url: https://github.com/RetroXR/RetroXR
+  github: https://github.com/RetroXR/RetroXR
   icon: res/retroxr.svg
   featured: true
   role: founder
@@ -85,7 +85,7 @@ projects:
   - Agents
   url: https://github.com/XargonWan/Synthetic_Heart
   github: https://github.com/XargonWan/Synthetic_Heart
-  icon: res/synthetic-heart.svg
+  icon: res/synthetic-heart.png
   featured: true
   role: founder
 - name: HyPrism
@@ -107,7 +107,7 @@ projects:
   - Open Source
   url: https://github.com/XargonWan/HyPrism
   github: https://github.com/XargonWan/HyPrism
-  icon: res/hyprism.svg
+  icon: res/hyprism.png
   featured: false
   role: contributor
 - name: VIDEODROME
@@ -132,6 +132,50 @@ projects:
   icon: res/videodrome.svg
   featured: false
   role: founder
+- name: MOG - My Own Games
+  type:
+    en: Self-hosted gaming
+    it: Gaming self-hosted
+    jp: セルフホスト型ゲーム管理
+  label:
+    en: Open source
+    it: Open source
+    jp: オープンソース
+  description:
+    en: A self-hosted game library with client-server installation, updates and save synchronization.
+    it: Libreria di giochi self-hosted con installazione client-server, aggiornamenti e sincronizzazione dei salvataggi.
+    jp: クライアント・サーバー方式でゲームのインストール、更新、セーブデータ同期を行うセルフホスト型ライブラリ。
+  tags:
+  - Python
+  - Self-hosting
+  - Gaming
+  url: https://github.com/MOG-My-Own-Games
+  github: https://github.com/MOG-My-Own-Games/MOG-Client
+  icon: res/mog.png
+  featured: false
+  role: founder
+- name: AmberELEC / 351ELEC
+  type:
+    en: Embedded Linux
+    it: Linux embedded
+    jp: 組み込みLinux
+  label:
+    en: Former Project Administrator & Developer
+    it: Ex amministratore e sviluppatore del progetto
+    jp: 元プロジェクト管理者・開発者
+  description:
+    en: Former project administrator and developer of the open-source Linux firmware for retro gaming handhelds, originally known as 351ELEC.
+    it: Ex amministratore e sviluppatore del firmware Linux open source per console portatili da retrogaming, originariamente noto come 351ELEC.
+    jp: 351ELECとして始まった携帯型レトロゲーム機向けオープンソースLinuxファームウェアの元プロジェクト管理者・開発者。
+  tags:
+  - Embedded Linux
+  - Emulation
+  - Open Source
+  url: https://amberelec.org/
+  github: https://github.com/AmberELEC/AmberELEC
+  icon: res/amberelec.svg
+  featured: false
+  role: contributor
 press:
 - title:
     en: 'Inside RetroXR with Xenu: The Developer Bringing Retro Gaming’s Rituals into
