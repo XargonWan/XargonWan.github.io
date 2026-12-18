@@ -149,7 +149,7 @@ projects:
   - Python
   - Self-hosting
   - Gaming
-  url: https://github.com/MOG-My-Own-Games
+  url: https://mog-my-own-games.github.io/
   github: https://github.com/MOG-My-Own-Games/MOG-Client
   icon: res/mog.png
   featured: false
