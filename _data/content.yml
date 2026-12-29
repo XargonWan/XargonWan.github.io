@@ -195,7 +195,7 @@ projects:
   - Digital Preservation
   url: https://xargonwan.github.io/reStella-View/
   github: https://github.com/XargonWan/reStella-View
-  icon: res/restella.svg
+  icon: https://xargonwan.github.io/reStella-View/logo.png
   featured: false
   role: founder
 - name: 'One Must Fall: 2100'
@@ -217,7 +217,7 @@ projects:
   - Open Source
   url: https://github.com/XargonWan/One-Must-Fall-2100
   github: https://github.com/XargonWan/One-Must-Fall-2100
-  icon: res/omf2100.svg
+  icon: https://media.githubusercontent.com/media/XargonWan/One-Must-Fall-2100/develop/assets/ui/logo/icon.png
   featured: false
   role: founder
 press:
