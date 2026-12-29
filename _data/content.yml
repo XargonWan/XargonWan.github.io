@@ -176,6 +176,50 @@ projects:
   icon: res/amberelec.svg
   featured: false
   role: contributor
+- name: reStella View
+  type:
+    en: Digital preservation / Emulation
+    it: Preservazione digitale / Emulazione
+    jp: デジタル保存 / エミュレーション
+  label:
+    en: Open source
+    it: Open source
+    jp: オープンソース
+  description:
+    en: A community-driven reconstruction of the Nintendo Satellaview broadcast experience, with scheduled programming and digital preservation at its core.
+    it: Ricostruzione comunitaria dell'esperienza di trasmissione del Nintendo Satellaview, con palinsesti programmati e preservazione digitale.
+    jp: 任天堂サテラビューの放送体験をコミュニティで再現し、番組編成とデジタル保存に取り組むプロジェクト。
+  tags:
+  - Satellaview
+  - Emulation
+  - Digital Preservation
+  url: https://xargonwan.github.io/reStella-View/
+  github: https://github.com/XargonWan/reStella-View
+  icon: res/restella.svg
+  featured: false
+  role: founder
+- name: 'One Must Fall: 2100'
+  type:
+    en: Game development
+    it: Sviluppo videogiochi
+    jp: ゲーム開発
+  label:
+    en: Work in progress
+    it: In sviluppo
+    jp: 開発中
+  description:
+    en: An unofficial fan-made sequel to One Must Fall 2097, featuring 2D robot combat rendered in 3D with Godot 4 and inspired by OpenOMF.
+    it: Seguito amatoriale non ufficiale di One Must Fall 2097, con combattimenti tra robot in 2D renderizzati in 3D con Godot 4, ispirato a OpenOMF.
+    jp: One Must Fall 2097の非公式ファンメイド続編。OpenOMFを基にGodot 4で開発する、3D描画の2Dロボット格闘ゲーム。
+  tags:
+  - Godot
+  - Fighting Games
+  - Open Source
+  url: https://github.com/XargonWan/One-Must-Fall-2100
+  github: https://github.com/XargonWan/One-Must-Fall-2100
+  icon: res/omf2100.svg
+  featured: false
+  role: founder
 press:
 - title:
     en: 'Inside RetroXR with Xenu: The Developer Bringing Retro Gaming’s Rituals into
